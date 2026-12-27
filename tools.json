@@ -1,0 +1,182 @@
+[
+ {
+  "name": "Skill file reading time",
+  "unit": "min",
+  "fields": [
+   {
+    "label": "Skill words",
+    "default": 1800.0
+   },
+   {
+    "label": "Reading speed (words/min)",
+    "default": 200.0
+   }
+  ],
+  "expr": "a/b"
+ },
+ {
+  "name": "Token cost per skill load",
+  "unit": "\u20ac",
+  "fields": [
+   {
+    "label": "Skill tokens",
+    "default": 2400.0
+   },
+   {
+    "label": "Price per 1M tokens (\u20ac)",
+    "default": 3.0
+   }
+  ],
+  "expr": "a/1000000*b"
+ },
+ {
+  "name": "Skills fitting context",
+  "unit": "skills",
+  "fields": [
+   {
+    "label": "Context budget tokens",
+    "default": 60000.0
+   },
+   {
+    "label": "Tokens per skill",
+    "default": 2400.0
+   }
+  ],
+  "expr": "a/b"
+ },
+ {
+  "name": "Reuse payback",
+  "unit": "uses",
+  "fields": [
+   {
+    "label": "Build hours",
+    "default": 6.0
+   },
+   {
+    "label": "Minutes saved per use",
+    "default": 25.0
+   }
+  ],
+  "expr": "a*60/b"
+ },
+ {
+  "name": "Monthly time saved",
+  "unit": "hours/month",
+  "fields": [
+   {
+    "label": "Uses per month",
+    "default": 80.0
+   },
+   {
+    "label": "Minutes saved per use",
+    "default": 25.0
+   }
+  ],
+  "expr": "a*b/60"
+ },
+ {
+  "name": "Trigger precision",
+  "unit": "%",
+  "fields": [
+   {
+    "label": "Correct triggers",
+    "default": 46.0
+   },
+   {
+    "label": "Total triggers",
+    "default": 50.0
+   }
+  ],
+  "expr": "a/b*100"
+ },
+ {
+  "name": "Eval pass rate",
+  "unit": "%",
+  "fields": [
+   {
+    "label": "Passed cases",
+    "default": 34.0
+   },
+   {
+    "label": "Total cases",
+    "default": 40.0
+   }
+  ],
+  "expr": "a/b*100"
+ },
+ {
+  "name": "Maintenance load",
+  "unit": "h/month",
+  "fields": [
+   {
+    "label": "Skills maintained",
+    "default": 24.0
+   },
+   {
+    "label": "Minutes per skill per month",
+    "default": 20.0
+   }
+  ],
+  "expr": "a*b/60"
+ },
+ {
+  "name": "Coverage of tasks",
+  "unit": "%",
+  "fields": [
+   {
+    "label": "Tasks covered",
+    "default": 18.0
+   },
+   {
+    "label": "Tasks total",
+    "default": 25.0
+   }
+  ],
+  "expr": "a/b*100"
+ },
+ {
+  "name": "Example density",
+  "unit": "examples/1000 words",
+  "fields": [
+   {
+    "label": "Examples",
+    "default": 9.0
+   },
+   {
+    "label": "Skill words",
+    "default": 1800.0
+   }
+  ],
+  "expr": "a/(b/1000)"
+ },
+ {
+  "name": "Version churn",
+  "unit": "releases/year",
+  "fields": [
+   {
+    "label": "Releases per month",
+    "default": 2.0
+   },
+   {
+    "label": "Months",
+    "default": 12.0
+   }
+  ],
+  "expr": "a*b"
+ },
+ {
+  "name": "Team adoption",
+  "unit": "users",
+  "fields": [
+   {
+    "label": "Team size",
+    "default": 30.0
+   },
+   {
+    "label": "Adoption (%)",
+    "default": 60.0
+   }
+  ],
+  "expr": "a*b/100"
+ }
+]
